@@ -10,5 +10,12 @@
 - ADMISSIONS
 - DIAGNOSES_ICD
 - PROCEDURES_ICD
+- LABEVENTS
 
-**Since some outputs contain information on the data, clear all outputs before pushing!**
+I also used these dictionary tables to convert the diagnosis/procedure/labe event identifiers into readable names for the final model's feature importance chart:
+
+- D_LABITEMS
+- D_ICD_DIAGNOSES
+- D_ICD_PROCEDURES
+
+None of the outputs contain raw MIMIC data.
